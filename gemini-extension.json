@@ -1,0 +1,10 @@
+{
+  "name": "parlor-table",
+  "version": "1.0.0",
+  "description": "Classic table games (cards, board, dice) with rules, played free in the browser, and daily puzzles.",
+  "mcpServers": {
+    "parlor-table": {
+      "httpUrl": "https://parlortable.com/mcp"
+    }
+  }
+}
