@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "parlor-table": {
+      "type": "http",
+      "url": "https://parlortable.com/mcp"
+    }
+  }
+}
