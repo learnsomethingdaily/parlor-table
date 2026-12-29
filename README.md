@@ -9,7 +9,8 @@ Parlor Table (https://parlortable.com) is free to use. This is its public, read 
 ## Tools
 
 - `find_game`: Find a classic card, dice, domino or board game and how to play it
-- `daily_puzzles`: Today's daily deals and puzzles
+- `open_score_sheet`: Keep score for a game at a real table, in the chat (Spades with bids, nil and bags)
+- `count_cribbage_hand`: Count a cribbage hand or crib card by card
 
 Every answer is a short summary with a link to the full page on Parlor Table.
 
